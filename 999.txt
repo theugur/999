@@ -1,0 +1,7 @@
+
+git init
+git add .
+git commit -m "loadstring(game:HttpGet("https://raw.githubusercontent.com/VapeVoidware/VW-Add/main/nightsintheforest.lua", true))()"
+git branch -M main
+git remote add origin https://github.com/kullaniciadi/repo-adi.git
+git push -u origin main
